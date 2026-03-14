@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> restaurant website</title>
+  <!-- Google Font & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">Restraunt<span>Website</span></a>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- <li><a href="#contact" class="book-btn">Book a table</a></li> -->
+        </ul>
+      </nav>
+      <div class="nav-toggle" id="nav-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / HOME -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Authentic flavours,<br>modern soul</h1>
+        <p>Enjoy a curated dining experience with seasonal ingredients & wood‑fired perfection.</p>
+        <a href="#menu" class="btn">Explore menu</a>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <h2 class="section-title">Signature dishes</h2>
+        <div class="menu-grid">
+          <!-- card 1 -->
+          <div class="menu-card">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=250&fit=crop&auto=format" alt="Fluffy pancakes with berries" loading="lazy">
+            </div>
+            <div class="menu-info">
+              <h3>Wild berry pancakes</h3>
+              <p>Fluffy buttermilk pancakes, mixed berries, maple syrup.</p>
+              <div class="price">$14.9 <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+          <!-- card 2 -->
+          <div class="menu-card">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=250&fit=crop&auto=format" alt="Gourmet burger" loading="lazy">
+            </div>
+            <div class="menu-info">
+              <h3>Smoked brisket burger</h3>
+              <p>Angus beef, cheddar, caramelized onions, garlic aioli.</p>
+              <div class="price">$18.5 <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+          <!-- card 3 -->
+          <div class="menu-card">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=250&fit=crop&auto=format" alt="Fresh salad bowl" loading="lazy">
+            </div>
+            <div class="menu-info">
+              <h3>Harvest bowl</h3>
+              <p>Quinoa, roasted veggies, avocado, lemon-tahini.</p>
+              <div class="price">$15.2 <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+          <!-- card 4 -->
+          <div class="menu-card">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=250&fit=crop&auto=format" alt="Creamy pasta" loading="lazy">
+            </div>
+            <div class="menu-info">
+              <h3>Mushroom truffle pasta</h3>
+              <p>Tagliatelle, wild mushrooms, parmesan, black truffle oil.</p>
+              <div class="price">$19.8 <i class="fas fa-arrow-right"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container about-wrapper">
+        <div class="about-text">
+          <h2 class="section-title">Our story</h2>
+          <p>Born from a love of bold flavors and rustic simplicity, Bistro Modern brings the warmth of a neighborhood kitchen with the elegance of a fine‑dining twist. Our open kitchen lets you see the chefs at work, and every dish is crafted with locally sourced, seasonal ingredients.</p>
+          <p>We believe that great food brings people together — whether it's a weekday dinner or a special celebration. Come for the food, stay for the atmosphere.</p>
+          <a href="#contact" class="btn">Reserve a table</a>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=600&h=400&fit=crop&auto=format" alt="Interior of the restaurant with wooden tables and warm light" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RESERVATION -->
+    <section id="contact" class="contact">
+      <div class="container contact-container">
+        <div class="contact-info">
+          <h3>Reservations & contact</h3>
+          <div class="info-item">
+            <i class="fas fa-map-pin"></i>
+            <span>24 King Street, Charleston, SC 29401</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>(843) 555‑BISTRO</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <span>hello@bistromodern.com</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Sat: 11am – 10pm<br>Sunday: 10am – 9pm (brunch all day)</span>
+          </div>
+        </div>
+        <div class="reservation-form">
+          <h3 style="margin-bottom: 1.5rem;">Book your table</h3>
+          <form id="reserveForm">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" placeholder="First name" required>
+              </div>
+              <div class="form-group">
+                <input type="text" placeholder="Last name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email address" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" required>
+              </div>
+              <div class="form-group">
+                <input type="time" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <select required>
+                <option value="" disabled selected>Number of guests</option>
+                <option>1 guest</option>
+                <option>2 guests</option>
+                <option>3 guests</option>
+                <option>4 guests</option>
+                <option>5+ guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea rows="2" placeholder="Special requests (optional)"></textarea>
+            </div>
+            <button type="submit" class="btn">Confirm reservation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2025 Bistro Modern. All rights reserved. Demo purpose.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
